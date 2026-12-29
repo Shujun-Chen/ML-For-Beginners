@@ -1,3 +1,8 @@
+## 维护者立场声明（关于本 fork / Note on this fork）
+
+本仓库为第三方开源项目的 fork，上游原始代码与既有授权条款保持不变（版权归原作者及上游协议所有），本声明**不替换上游 `LICENSE`**。
+维护者本人反对 Anthropic 限制外部 AI 研究的政策，立场支持 **MIT + NO CLAUDE（`MITNC-1.0`）** 倡议。
+
 [![GitHub license](https://img.shields.io/github/license/microsoft/ML-For-Beginners.svg)](https://github.com/microsoft/ML-For-Beginners/blob/master/LICENSE)
 [![GitHub contributors](https://img.shields.io/github/contributors/microsoft/ML-For-Beginners.svg)](https://GitHub.com/microsoft/ML-For-Beginners/graphs/contributors/)
 [![GitHub issues](https://img.shields.io/github/issues/microsoft/ML-For-Beginners.svg)](https://GitHub.com/microsoft/ML-For-Beginners/issues/)
